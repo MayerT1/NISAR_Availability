@@ -10,7 +10,7 @@ Coverage itself is strong. Every AOI has 30 to 97 GCOV acquisition dates, with a
 
 ## Workflow context
 
-DenseForestViT is trained on GEDI footprints from 200 non-overlapping 10 × 10 km AOIs in the southern and central Appalachian Level IV ecoregions. Each filtered GEDI L1B/L2A/L2B shot from 1 April 2019 to 31 December 2024 is the centroid of a 32 × 32 pixel chip. Those chips are cut from eight EO modalities (41 bands) at native resolution.
+DenseForestViT is trained on GEDI footprints from 200 non-overlapping 10 × 10 km AOIs in the southern and central Appalachian Level IV ecoregions. Each filtered GEDI L1B/L2A/L2B shot and is the centroid of a 32 × 32 pixel chip. Those chips are cut from eight EO modalities (41 bands) at native resolution.
 
 The only SAR input is Sentinel-1 C-band GRD: VV, VH, the VV/VH ratio and a normalized difference. The optical inputs are annual median composites. Stage 2 runs wall-to-wall inference from 2024 imagery at Sewanee, MLBS and ORNL. Stage 3 checks the resulting maps against ALS and field data at those sites.
 
