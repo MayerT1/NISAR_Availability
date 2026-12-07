@@ -8,8 +8,6 @@ NISAR cannot be added to the current DenseForestViT workflow. The blocker is tim
 
 Coverage itself is strong. Every AOI has 30 to 97 GCOV acquisition dates, with a median revisit of 6 days. However, only six weeks of that record (22 October to 1 December 2026) is at VALIDATED maturity. The rest is BETA or PROVISIONAL.
 
-NISAR therefore belongs in a follow-on study (Paper 2) built on a matched 2025–2026 epoch, not in Paper 1.
-
 ## Workflow context
 
 DenseForestViT is trained on GEDI footprints from 200 non-overlapping 10 × 10 km AOIs in the southern and central Appalachian Level IV ecoregions. Each filtered GEDI L1B/L2A/L2B shot from 1 April 2019 to 31 December 2024 is the centroid of a 32 × 32 pixel chip. Those chips are cut from eight EO modalities (41 bands) at native resolution.
@@ -68,7 +66,7 @@ embedded content: GEDI window and covariate year from DenseForestViT Paper 1 (Se
 
 ## Recommendation
 
-Leave NISAR out of Paper 1 and design Paper 2 around a matched 2025–2026 epoch.
+Leave NISAR out of Paper 1
 
 **Paper 1 (current DenseForestViT).** Keep the GEDI baseline and the 2024 covariate stack unchanged. Name the absence of L-band SAR as a limitation, and present NISAR as future work, citing this coverage analysis.
 
